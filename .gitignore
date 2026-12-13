@@ -1,0 +1,10 @@
+# Build artefacts (never committed)
+build/
+dep/
+deps/
+dist/
+plugin.dylib
+*.vcvplugin
+.DS_Store
+# Local Ambika firmware research copy (not shipped, not published)
+reference/

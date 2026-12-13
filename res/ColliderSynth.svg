@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="380" viewBox="0 0 540 380">
+<rect width="540" height="380" fill="#1f1f1f"/>
+<rect x="5" y="5" width="530" height="370" rx="4" fill="none" stroke="#555" stroke-width="1"/>
+<text x="270" y="15" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Collider Synth</text>
+<text x="270" y="26" fill="#b0b0b0" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Hybrid Polyphonic Module</text>
+<text x="45" y="42" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Osc1 Shape</text>
+<text x="115" y="42" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Osc1 Param</text>
+<text x="185" y="42" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Osc1 Range</text>
+<text x="255" y="42" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Osc1 Detune</text>
+<text x="45" y="66" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Osc2 Shape</text>
+<text x="115" y="66" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Osc2 Param</text>
+<text x="185" y="66" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Osc2 Range</text>
+<text x="255" y="66" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Osc2 Detune</text>
+<text x="45" y="90" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Mix Bal</text>
+<text x="115" y="90" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Crossmod Op</text>
+<text x="185" y="90" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Crossmod Amt</text>
+<text x="255" y="90" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Sub Shape</text>
+<text x="325" y="90" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Sub Level</text>
+<text x="45" y="114" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Noise</text>
+<text x="115" y="114" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Fuzz</text>
+<text x="185" y="114" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Crush</text>
+<text x="45" y="138" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Filter Type</text>
+<text x="115" y="138" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Cutoff</text>
+<text x="185" y="138" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Reson</text>
+<text x="255" y="138" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Filt Mode</text>
+<text x="325" y="138" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Env2 Amt</text>
+<text x="395" y="138" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">LFO2 Amt</text>
+<text x="45" y="162" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Master Vol</text>
+<text x="115" y="162" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Voice Mode</text>
+<text x="185" y="162" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Legato</text>
+<text x="255" y="162" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Glide</text>
+<text x="325" y="162" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Spread</text>
+<text x="45" y="186" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Octave</text>
+<text x="115" y="186" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Voice Tune</text>
+<text x="185" y="186" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Master Tune</text>
+<text x="255" y="186" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Clock Count</text>
+<text x="45" y="210" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Generator</text>
+<text x="115" y="210" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Attack</text>
+<text x="185" y="210" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Decay</text>
+<text x="255" y="210" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Sustain</text>
+<text x="325" y="210" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Release</text>
+<text x="45" y="234" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Rate</text>
+<text x="115" y="234" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Waveform</text>
+<text x="185" y="234" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Trig Mode</text>
+<text x="255" y="234" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Rate Mode</text>
+<text x="45" y="258" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Slot</text>
+<text x="115" y="258" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Mod Src</text>
+<text x="185" y="258" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Mod Dst</text>
+<text x="255" y="258" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Mod Amt</text>
+<text x="45" y="282" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Modifier</text>
+<text x="115" y="282" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Mod In 1</text>
+<text x="185" y="282" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Mod In 2</text>
+<text x="255" y="282" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Mod Op</text>
+<text x="270" y="298" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="7" font-weight="bold" text-anchor="middle">Inputs</text>
+<text x="40" y="306" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Pitch</text>
+<text x="100" y="306" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Gate</text>
+<text x="160" y="306" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Clock</text>
+<text x="220" y="306" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Vel</text>
+<text x="280" y="306" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">After</text>
+<text x="340" y="306" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Bend</text>
+<text x="400" y="306" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Wheel</text>
+<text x="460" y="306" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Wheel2</text>
+<text x="520" y="306" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Expr</text>
+<text x="470" y="330" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="7" font-weight="bold" text-anchor="middle">Outputs</text>
+<text x="40" y="330" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Main</text>
+<text x="100" y="330" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Vce 1</text>
+<text x="160" y="330" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Vce 2</text>
+<text x="220" y="330" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Vce 3</text>
+<text x="280" y="330" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Vce 4</text>
+<text x="340" y="330" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Vce 5</text>
+<text x="400" y="330" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6.5" font-weight="normal" text-anchor="middle">Vce 6</text>
+</svg>

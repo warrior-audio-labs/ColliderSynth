@@ -1,0 +1,14 @@
+Collider Synth notices
+======================
+
+Licence: GNU General Public License v3 or later (see LICENSE).
+
+Collider Synth is an independent reimplementation inspired by the
+Mutable Instruments Ambika polyphonic synthesizer. Oscillator,
+filter, envelope, modulation, and preset-format behaviour follows
+the open-source Ambika firmware and documentation (GPL-3.0 firmware;
+CC BY-SA 3.0 hardware documentation) by Emilie Gillet / Mutable
+Instruments, via https://github.com/pichenettes/ambika. Wavetable
+and LFO data tables are generated from that repository's data and
+generation recipes under GPL-3.0 terms. This is not an official
+Mutable Instruments product. Analogue filters are digital models.

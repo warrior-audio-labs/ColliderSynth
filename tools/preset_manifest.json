@@ -1,0 +1,396 @@
+{
+  "total_pro_files": 486,
+  "converted_ok": 486,
+  "field_errors": [],
+  "selected": [
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/000.PRO",
+      "name": "Junon",
+      "preset": "Root/Junon.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/008.PRO",
+      "name": "Shorty",
+      "preset": "Root/Shorty.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/015.PRO",
+      "name": "Puddle",
+      "preset": "Root/Puddle.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/023.PRO",
+      "name": "Digattak",
+      "preset": "Root/Digattak.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/031.PRO",
+      "name": "Sexy boy",
+      "preset": "Root/Sexy boy.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/038.PRO",
+      "name": "Hammrhnd",
+      "preset": "Root/Hammrhnd.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/046.PRO",
+      "name": "Fm glass",
+      "preset": "Root/Fm glass.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/054.PRO",
+      "name": "Slow sweep",
+      "preset": "Root/Slow sweep.vcvpreset",
+      "filter_type": 0
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/062.PRO",
+      "name": "Klaa'tuu",
+      "preset": "Root/Klaa-tuu.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/069.PRO",
+      "name": "Haunted",
+      "preset": "Root/Haunted.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/077.PRO",
+      "name": "Pwm brass",
+      "preset": "Root/Pwm brass.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/085.PRO",
+      "name": "Maritron",
+      "preset": "Root/Maritron.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/092.PRO",
+      "name": "Bloby",
+      "preset": "Root/Bloby.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/100.PRO",
+      "name": "Vibro555",
+      "preset": "Root/Vibro555.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/108.PRO",
+      "name": "Vocochip",
+      "preset": "Root/Vocochip.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/115.PRO",
+      "name": "Kutcheri",
+      "preset": "Root/Kutcheri.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/A/123.PRO",
+      "name": "Kicker",
+      "preset": "Root/Kicker.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/B/003.PRO",
+      "name": "PolarStation",
+      "preset": "Root/PolarStation.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/B/011.PRO",
+      "name": "Vishuv",
+      "preset": "Root/Vishuv.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/B/018.PRO",
+      "name": "Epic",
+      "preset": "Root/Epic.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/F/004.PRO",
+      "name": "Game Day",
+      "preset": "Root/Game Day.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/F/012.PRO",
+      "name": "Migraine",
+      "preset": "Root/Migraine.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/F/019.PRO",
+      "name": "Preciou2",
+      "preset": "Root/Preciou2.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/F/027.PRO",
+      "name": "Heil Boy",
+      "preset": "Root/Heil Boy.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/F/035.PRO",
+      "name": "Brastles",
+      "preset": "Root/Brastles.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/F/042.PRO",
+      "name": "ElekTrik",
+      "preset": "Root/ElekTrik.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/F/050.PRO",
+      "name": "Keyringa",
+      "preset": "Root/Keyringa.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/F/058.PRO",
+      "name": "BassFshn",
+      "preset": "Root/BassFshn.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/F/066.PRO",
+      "name": "Hammered",
+      "preset": "Root/Hammered.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/F/073.PRO",
+      "name": "PhadThai",
+      "preset": "Root/PhadThai.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/001.PRO",
+      "name": "Moof?",
+      "preset": "Root/Moof-.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/009.PRO",
+      "name": "VICdBass",
+      "preset": "Root/VICdBass.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/016.PRO",
+      "name": "Liquid",
+      "preset": "Root/Liquid.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/024.PRO",
+      "name": "Borg",
+      "preset": "Root/Borg.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/032.PRO",
+      "name": "Groowox",
+      "preset": "Root/Groowox.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/039.PRO",
+      "name": "E-piano",
+      "preset": "Root/E-piano.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/047.PRO",
+      "name": "Persephone",
+      "preset": "Root/Persephone.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/055.PRO",
+      "name": "Fat sweeep",
+      "preset": "Root/Fat sweeep.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/063.PRO",
+      "name": "Unity",
+      "preset": "Root/Unity.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/070.PRO",
+      "name": "Ppgpuram",
+      "preset": "Root/Ppgpuram.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/078.PRO",
+      "name": "Arp synth",
+      "preset": "Root/Arp synth.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/086.PRO",
+      "name": "RendezVous",
+      "preset": "Root/RendezVous.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/093.PRO",
+      "name": "Neowaves",
+      "preset": "Root/Neowaves.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/101.PRO",
+      "name": "LoFiFlut",
+      "preset": "Root/LoFiFlut.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/109.PRO",
+      "name": "Bob",
+      "preset": "Root/Bob.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/116.PRO",
+      "name": "Deus-ex",
+      "preset": "Root/Deus-ex.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/goldencard/PROGRAM/BANK/S/124.PRO",
+      "name": "Snare",
+      "preset": "Root/Snare.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/004.PRO",
+      "name": "virgin",
+      "preset": "Root/virgin.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/012.PRO",
+      "name": "teebee",
+      "preset": "Root/teebee.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/019.PRO",
+      "name": "digobass",
+      "preset": "Root/digobass.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/027.PRO",
+      "name": "bacon",
+      "preset": "Root/bacon.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/035.PRO",
+      "name": "tremolo",
+      "preset": "Root/tremolo.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/042.PRO",
+      "name": "collegue",
+      "preset": "Root/collegue.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/050.PRO",
+      "name": "fatsweep",
+      "preset": "Root/fatsweep.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/058.PRO",
+      "name": "bows",
+      "preset": "Root/bows.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/065.PRO",
+      "name": "simplBra",
+      "preset": "Root/simplBra.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/073.PRO",
+      "name": "leitmtiv",
+      "preset": "Root/leitmtiv.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/081.PRO",
+      "name": "goarp",
+      "preset": "Root/goarp.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/089.PRO",
+      "name": "ominous",
+      "preset": "Root/ominous.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/096.PRO",
+      "name": "noisBell",
+      "preset": "Root/noisBell.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/104.PRO",
+      "name": "lev+dub",
+      "preset": "Root/lev-dub.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/112.PRO",
+      "name": "xterm",
+      "preset": "Root/xterm.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/119.PRO",
+      "name": "kicker",
+      "preset": "Root/kicker 2.vcvpreset",
+      "filter_type": 2
+    },
+    {
+      "source": "controller/data/programs/127.PRO",
+      "name": "in>noodl",
+      "preset": "Root/in-noodl.vcvpreset",
+      "filter_type": 2
+    }
+  ],
+  "special_presets": [
+    "Operation Sparkel.vcvpreset",
+    "Operation Sparkel 2.vcvpreset"
+  ],
+  "selection_rule": "64 of 486 converted programs, evenly spaced across the sorted relative-path list, grouped by source bank folder (Root = data/ programs)."
+}

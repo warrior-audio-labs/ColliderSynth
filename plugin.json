@@ -1,0 +1,26 @@
+{
+  "slug": "ColliderSynth",
+  "name": "Collider Synth",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/ColliderSynth",
+  "manualUrl": "https://github.com/warrior-audio-labs/ColliderSynth",
+  "sourceUrl": "https://github.com/warrior-audio-labs/ColliderSynth",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "ColliderSynth",
+      "name": "Collider Synth",
+      "description": "Ambika-style hybrid polysynth \u2014 six voices, dual oscillators, modelled analogue filters, modulation matrix, accessible for RackAccess. Based on the open-source Mutable Instruments Ambika firmware (GPL-3.0); not an official Mutable Instruments product.",
+      "tags": [
+        "Synth",
+        "Polyphonic"
+      ]
+    }
+  ]
+}
