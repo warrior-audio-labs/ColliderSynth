@@ -1,10 +1,6 @@
 # Collider Synth
 
-<!-- OWNER DESCRIPTION TEXT GOES HERE: the module owner will type/paste the
-     description of what this module is. The agent replaces this comment block
-     with that verbatim text. Everything below is written by the agent. -->
-
-_Placeholder — module description to be supplied by the owner._
+This is Collider Synth, A unique complete synth voice module plugin for VCV rack. It has lots of types of digital synthesis on board, and it is the kind of thing I always wanted to make, so when Rack Access launched, I decided to make it. It is completely compatible with rack access and should be accessible and compatible to those blind users who are using screen readers. It was vibe coded with AI, open code specifically. I am not a software developer and I do not claim to be. If you are a user, feel free to enjoy the plugin, and if you are a developer and feel that you can make a meaningful contribution to the project, then please feel free to submit your contributions for review.
 
 A fully RackAccess-compatible VCV Rack adaptation of the Mutable Instruments
 Ambika hybrid polysynth: six voices, two digital oscillators per voice with
