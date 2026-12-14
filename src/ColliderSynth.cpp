@@ -32,7 +32,7 @@ static const char* kSubLabels[11] = {
 static const char* kCrossmodLabels[6] = {"Mix", "Sync", "Ring", "XOR", "Fold", "Bits"};
 static const char* kFilterTypeLabels[3] = {"SMR4-style Ladder", "4P-style OTA", "SVF Multimode"};
 static const char* kFilterModeLabels[4] = {"Low-pass", "Band-pass", "High-pass", "Notch"};
-static const char* kGenLabels[7] = {"Envelope 1", "Envelope 2", "Envelope 3", "LFO 1", "LFO 2", "LFO 3", "Voice LFO"};
+static const char* kGenLabels[7] = {"Envelope 1 (assignable)", "Envelope 2 (filter and assignable)", "Envelope 3 (assignable)", "LFO 1", "LFO 2", "LFO 3", "Voice LFO"};
 static const char* kLfoWaveLabels[20] = {
 	"Triangle", "Square", "Sample and Hold", "Ramp ascending",
 	"Wavetable LFO 1", "Wavetable LFO 2", "Wavetable LFO 3", "Wavetable LFO 4",
@@ -44,7 +44,7 @@ static const char* kTriggerModeLabels[3] = {"Free", "Envelope resets LFO", "LFO 
 static const char* kRateModeLabels[2] = {"Free", "Synced"};
 static const char* kVoiceModeLabels[3] = {"Poly", "Mono unison", "Duo"};
 static const char* kSourceLabels[28] = {
-	"Envelope 1", "Envelope 2", "Envelope 3", "LFO 1", "LFO 2", "LFO 3", "Voice LFO",
+	"Envelope 1 (assignable)", "Envelope 2 (filter and assignable)", "Envelope 3 (assignable)", "LFO 1", "LFO 2", "LFO 3", "Voice LFO",
 	"Modifier 1", "Modifier 2", "Modifier 3", "Modifier 4",
 	"Velocity", "Aftertouch", "Pitch bend", "Wheel", "Wheel 2", "Expression",
 	"Note", "Gate", "Noise", "Random",
